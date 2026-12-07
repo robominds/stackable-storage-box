@@ -11,7 +11,7 @@ Designed by **Mark Castelluccio**. The model was built in [SolidCraft](https://s
 | `stackable_box.sc` | SolidCraft source: full feature timeline and parameters |
 | `stackable_box.3mf` | Ready to print: box and lid laid flat on their print faces |
 | `stackable_box.step` | Neutral CAD exchange format |
-| `versions/` | Earlier design iterations (v1 to v3) |
+| `versions/` | Earlier design iterations (v1 to v4) |
 
 ## Features
 
@@ -41,14 +41,24 @@ Overall size: 100 × 130 × 50 mm, plus the 2.2 mm label frame and the 0.6 mm st
 | `lid_t`, `slot_h`, `gap` | 2, 2.4, 0.3 mm | Lid edge thickness, groove height, sliding clearance |
 | `card_w`, `card_h`, `card_t` | 60, 30, 1 mm | Label card size and slot thickness |
 | `rail_w`, `rail_p`, `lip_o` | 4, 2.2, 1.5 mm | Label rail width, how far it stands out, and how far its lip overlaps the card |
+| `arm_w`, `slit_w`, `slit_l` | 2.5, 1, 28 mm | Spring arm width, slit width, slit length |
+| `bump_h`, `bump_len`, `bump_y`, `bump_t` | 0.7, 6, 6, 0.7 mm | Snap bump reach, length, position from the front, thickness |
+| `notch_c` | 0.2 mm | Clearance between the snap bump and its catch notch |
+| `ridge_w` | 1 mm | Stacking lip width and height; the bottom chamfer is `ridge_w + 0.4 mm` |
+| `panel_in`, `panel_front`, `panel_r`, `panel_d` | 8, 20, 5, 0.4 mm | Lid panel inset from the sides and from the front, corner radius, depth |
+| `hex_r`, `hex_web`, `hex_d` | 6.5, 1.2, 0.6 mm | Hex emblem cell size, web between cells, depth |
+| `grip_l`, `grip_w`, `grip_y`, `grip_d` | 36, 5, 11, 1 mm | Finger grip length, width, position from the front, depth |
+| `soft_r` | 0.6 mm | Round-over radius on the lid top and label rails |
 
-**Not fully parametric yet.** These parameters drive the box, cavity, grooves, lid plate, raised lid top, front block, label holder and stacking lip. The following are drawn at fixed coordinates and do **not** follow changes to `W`, `D`, `H`, `wall`, `lip` or `groove_d`:
+The design is **fully parametric**. Every sketch is placed by parameter expressions or dimensions and ends with no free degrees of freedom; every feature size is an expression; every fillet and chamfer edge follows its parameters. The derived parameters `lid_e`, `groove_x`, `hex_hw`, `hex_p`, `hex_dy` and `hex_cy` are calculated from the ones above; change those, not the derived ones.
 
-- the snap bumps and catch notches
-- the 45° roof profiles over the groove
-- the positions of the hex emblem and finger grip
+Checked by rebuilding at 120 × 150 × 70 mm with 3.4 mm walls, and at 80 × 100 × 40 mm with a 50 × 22 mm card. Both rebuilt with no feature errors and the same face counts, and the lid did not touch the box. To make another size, open `stackable_box.sc` in SolidCraft, change the parameters, and export a new `.3mf`. Or from a shell:
 
-Changing `card_*`, `gap` or `r` is safe. Re-check the other parameters after changing them.
+```
+solidcraft-cli run --in stackable_box.sc --param W=80mm --param D=100mm --param H=40mm --out box_small.3mf
+```
+
+The command line writes the parts where they sit in the model, with the lid in place on the box. Use your slicer's auto-arrange to separate them; both already face the right way up for printing.
 
 ## Version history
 
@@ -57,4 +67,5 @@ Changing `card_*`, `gap` or `r` is safe. Re-check the other parameters after cha
 | v1 | Square box, plain sliding lid with arrows, stacking foot |
 | v2 | 130 mm deep, label frame, corner stacking posts, snap-fit spring arms, hex lid |
 | v3 | Support-free: 45° chamfers on the groove ceilings, label rail and stacking pockets; rounded edges |
-| v4 (current) | Lid flush with the rim, front block filling the opening, rounded self-centering stacking lip |
+| v4 | Lid flush with the rim, front block filling the opening, rounded self-centering stacking lip |
+| v5 (current) | Fully parametric: snap catch, groove roofs, lid panel, hex emblem, grip and stacking lip all driven by parameters. The geometry at the default size is identical to v4 |
