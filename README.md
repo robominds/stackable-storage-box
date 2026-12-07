@@ -2,7 +2,7 @@
 
 A 3D-printable storage box with a sliding lid that snaps shut, a label holder on the front, and a self-centering stacking edge. Both parts print without supports.
 
-Designed by **Mark Castelluccio**. The model was built in [SolidCraft](https://solidcraft.io/) by [Claude Code](https://claude.com/claude-code), Anthropic's AI coding agent, which drove SolidCraft through its MCP server from Mark's descriptions and reference photos. The idea came from a [Print N Repeat video](https://www.youtube.com/watch?v=C7cZ_wLDjIs) about designing a stackable box with AI in SolidCraft. This design was modelled independently from photos and contains no files from that project.
+Designed by **Mark Castelluccio**. The model was built in [SolidCraft](https://solidcraft.io/) by [Claude Code](https://claude.com/claude-code), Anthropic's AI coding agent, which drove SolidCraft through its MCP server from Mark's descriptions and reference photos. Inspired by Print N Repeat; see [Credits](#credits).
 
 ## Files
 
@@ -69,3 +69,13 @@ The command line writes the parts where they sit in the model, with the lid in p
 | v3 | Support-free: 45° chamfers on the groove ceilings, label rail and stacking pockets; rounded edges |
 | v4 | Lid flush with the rim, front block filling the opening, rounded self-centering stacking lip |
 | v5 (current) | Fully parametric: snap catch, groove roofs, lid panel, hex emblem, grip and stacking lip all driven by parameters. The geometry at the default size is identical to v4 |
+
+## Credits
+
+- **Inspiration:** [Print N Repeat](https://www.youtube.com/@printnrepeat), whose video [*Claude Can Design ANYTHING in This FREE CAD Software!*](https://www.youtube.com/watch?v=C7cZ_wLDjIs) shows a stackable storage box with a sliding lid designed with AI in SolidCraft. Their own model is on [MakerWorld](https://makerworld.com/en/models/3672527-stackable-storage-box). This design was modelled independently from photos of their box and contains none of their files. All rights in their video and model remain with them.
+- **CAD:** [SolidCraft](https://solidcraft.io/).
+- **AI assistance:** modelled with [Claude Code](https://claude.com/claude-code) (Anthropic) driving SolidCraft through its MCP server, directed and reviewed by Mark Castelluccio.
+
+## License
+
+© 2026 Mark Castelluccio. This design and its files are licensed under the [Creative Commons Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/). You may print, share and remix it for non-commercial purposes if you give credit and link back to this repository. The full text is in [`LICENSE`](LICENSE).
