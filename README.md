@@ -2,6 +2,10 @@
 
 A 3D-printable storage box with a sliding lid that snaps shut, a label holder on the front, and a self-centering stacking edge. Both parts print without supports.
 
+| Closed | Lid sliding open |
+|---|---|
+| ![Stackable box with the lid closed](images/render_iso.png) | ![Stackable box with the lid slid partly open](images/render_open.png) |
+
 Designed by **Mark Castelluccio**. The model was built in [SolidCraft](https://solidcraft.io/) by [Claude Code](https://claude.com/claude-code), Anthropic's AI coding agent, which drove SolidCraft through its MCP server from Mark's descriptions and reference photos. Inspired by Print N Repeat; see [Credits](#credits).
 
 ## Files
