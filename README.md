@@ -16,7 +16,7 @@ Designed by **Mark Castelluccio**. The model was built in [SolidCraft](https://s
 | `stackable_box.3mf` | Ready to print: box and lid laid flat on their print faces |
 | `stackable_box.step` | Neutral CAD exchange format |
 | `print/stackable_box_box.stl`, `print/stackable_box_lid.stl` | One STL per part, already on its print face, for slicers without 3MF support |
-| `versions/` | Earlier design iterations (v1 to v4) |
+| `versions/` | Earlier design iterations (v1 to v5) |
 
 ## Features
 
@@ -30,8 +30,8 @@ Designed by **Mark Castelluccio**. The model was built in [SolidCraft](https://s
 
 - **Orientation:** the box stands on its base; the lid lies flat, top facing up. The `.3mf` and the STLs already have both parts placed this way.
 - **No supports needed.** Every downward-facing surface is chamfered to 45°: the groove ceilings, the label rail and the stacking chamfer. The only flat overhangs left are under 1 mm: the tops of the catch notches, and a 0.2 mm ledge where the label rail's chamfer meets the front wall.
-- **Clearances:** the lid is designed for a 0.3 mm gap (`gap`) on each side. If your printer runs tight or loose, change `gap` and re-export.
-- Tested in CAD only. Print the lid and check the snap force before printing a batch.
+- **Clearances:** the lid is designed for a 0.4 mm gap (`gap`) on each side. If your printer runs tight or loose, change `gap` and re-export.
+- **Tested on a printer:** a full v5 lid and v6 fit-test sections (the front of the lid and a slice of the box rim) were printed in PLA on a MakerBot Replicator at 0.2 mm layers with a 0.4 mm nozzle. The v6 lid slides smoothly, the catch clicks shut, and the catch notches print cleanly. Other printers may need a different `gap`, so print the lid and check the fit before printing a batch.
 
 ## Size and parameters
 
@@ -43,11 +43,11 @@ Overall size: 100 × 130 × 50 mm, plus the 2.2 mm label frame and the 0.6 mm st
 | `wall`, `base_t` | 3, 2 mm | Wall and floor thickness |
 | `r` | 1.5 mm | Vertical corner radius |
 | `groove_d`, `lip` | 1.2, 1.5 mm | Groove depth into the wall, and the wall above the groove |
-| `lid_t`, `slot_h`, `gap` | 2, 2.4, 0.3 mm | Lid edge thickness, groove height, sliding clearance |
+| `lid_t`, `slot_h`, `gap` | 2, 2.4, 0.4 mm | Lid edge thickness, groove height, sliding clearance |
 | `card_w`, `card_h`, `card_t` | 60, 30, 1 mm | Label card size and slot thickness |
 | `rail_w`, `rail_p`, `lip_o` | 4, 2.2, 1.5 mm | Label rail width, how far it stands out, and how far its lip overlaps the card |
-| `arm_w`, `slit_w`, `slit_l` | 2.5, 1, 28 mm | Spring arm width, slit width, slit length |
-| `bump_h`, `bump_len`, `bump_y`, `bump_t` | 0.7, 6, 6, 0.7 mm | Snap bump reach, length, position from the front, thickness |
+| `arm_w`, `slit_w`, `slit_l` | 3, 1, 28 mm | Spring arm width, slit width, slit length |
+| `bump_h`, `bump_len`, `bump_y`, `bump_t` | 1, 4, 6, 1 mm | Snap bump reach, length, position from the front, thickness |
 | `notch_c` | 0.2 mm | Clearance between the snap bump and its catch notch |
 | `ridge_w` | 1 mm | Stacking lip width and height; the bottom chamfer is `ridge_w + 0.4 mm` |
 | `panel_in`, `panel_front`, `panel_r`, `panel_d` | 8, 20, 5, 0.4 mm | Lid panel inset from the sides and from the front, corner radius, depth |
@@ -73,7 +73,8 @@ The command line writes the parts where they sit in the model, with the lid in p
 | v2 | 130 mm deep, label frame, corner stacking posts, snap-fit spring arms, hex lid |
 | v3 | Support-free: 45° chamfers on the groove ceilings, label rail and stacking pockets; rounded edges |
 | v4 | Lid flush with the rim, front block filling the opening, rounded self-centering stacking lip |
-| v5 (current) | Fully parametric: snap catch, groove roofs, lid panel, hex emblem, grip and stacking lip all driven by parameters. The geometry at the default size is identical to v4 |
+| v5 | Fully parametric: snap catch, groove roofs, lid panel, hex emblem, grip and stacking lip all driven by parameters. The geometry at the default size is identical to v4 |
+| v6 (current) | Tuned from printed fit tests. Sliding clearance 0.3 → 0.4 mm, so the lid no longer binds. Stronger snap: the bump reaches 1 mm instead of 0.7 mm and is 1 mm thick, its ramps are steeper (4 mm long instead of 6 mm), and the spring arms are 3 mm wide instead of 2.5 mm. The catch notches are now cut after the groove-roof chamfer and only as tall as the bump plus clearance, which removes a thin sliver of chamfer that printed as loose strands inside the notch |
 
 ## Credits
 
