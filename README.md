@@ -48,7 +48,7 @@ Overall size: 100 × 130 × 50 mm, plus the 2.2 mm label frame and the 0.6 mm st
 | `card_w`, `card_h`, `card_t` | 60, 30, 1 mm | Label card size and slot thickness |
 | `rail_w`, `rail_p`, `lip_o` | 4, 2.2, 1.5 mm | Label rail width, how far it stands out, and how far its lip overlaps the card |
 | `arm_w`, `slit_w`, `slit_l` | 3, 1, 28 mm | Spring arm width, slit width, slit length |
-| `bump_h`, `bump_len`, `bump_y`, `bump_t` | 1, 4, 6, 1 mm | Snap bump reach, length, position from the front, thickness |
+| `bump_h`, `bump_len`, `bump_y`, `bump_t` | 1, 4, 6, 0.8 mm | Snap bump reach, length, position from the front, thickness |
 | `notch_c` | 0.2 mm | Clearance between the snap bump and its catch notch |
 | `ridge_w` | 1 mm | Stacking lip width and height; the bottom chamfer is `ridge_w + 0.4 mm` |
 | `panel_in`, `panel_front`, `panel_r`, `panel_d` | 8, 20, 5, 0.4 mm | Lid panel inset from the sides and from the front, corner radius, depth |
@@ -75,7 +75,7 @@ The command line writes the parts where they sit in the model, with the lid in p
 | v3 | Support-free: 45° chamfers on the groove ceilings, label rail and stacking pockets; rounded edges |
 | v4 | Lid flush with the rim, front block filling the opening, rounded self-centering stacking lip |
 | v5 | Fully parametric: snap catch, groove roofs, lid panel, hex emblem, grip and stacking lip all driven by parameters. The geometry at the default size is identical to v4 |
-| v6 (current) | Tuned from printed fit tests. Sliding clearance 0.3 → 0.4 mm, so the lid no longer binds. Stronger snap: the bump reaches 1 mm instead of 0.7 mm and is 1 mm thick, its ramps are steeper (4 mm long instead of 6 mm), and the spring arms are 3 mm wide instead of 2.5 mm. The catch notches are now cut after the groove-roof chamfer and only as tall as the bump plus clearance, which removes a thin sliver of chamfer that printed as loose strands inside the notch |
+| v6 (current) | Tuned from printed fit tests. Sliding clearance 0.3 → 0.4 mm, so the lid no longer binds. Stronger snap: the bump reaches 1 mm instead of 0.7 mm and is 0.8 mm thick, its ramps are steeper (4 mm long instead of 6 mm), and the spring arms are 3 mm wide instead of 2.5 mm. The catch notches are now cut after the groove-roof chamfer and only as tall as the bump plus clearance, which removes a thin sliver of chamfer that printed as loose strands inside the notch. The notch top sits exactly where the groove's 45° roof chamfer starts, so the notch no longer cuts into the chamfer |
 
 ## Credits
 
