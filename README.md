@@ -15,6 +15,7 @@ Designed by **Mark Castelluccio**. The model was built in [SolidCraft](https://s
 | `stackable_box.sc` | SolidCraft source: full feature timeline and parameters |
 | `stackable_box.3mf` | Ready to print: box and lid laid flat on their print faces |
 | `stackable_box.step` | Neutral CAD exchange format |
+| `print/stackable_box_box.stl`, `print/stackable_box_lid.stl` | One STL per part, already on its print face, for slicers without 3MF support |
 | `versions/` | Earlier design iterations (v1 to v4) |
 
 ## Features
@@ -27,7 +28,7 @@ Designed by **Mark Castelluccio**. The model was built in [SolidCraft](https://s
 
 ## Printing
 
-- **Orientation:** the box stands on its base; the lid lies flat, top facing up. The `.3mf` already has both parts placed this way.
+- **Orientation:** the box stands on its base; the lid lies flat, top facing up. The `.3mf` and the STLs already have both parts placed this way.
 - **No supports needed.** Every downward-facing surface is chamfered to 45°: the groove ceilings, the label rail and the stacking chamfer. The only flat overhangs left are under 1 mm: the tops of the catch notches, and a 0.2 mm ledge where the label rail's chamfer meets the front wall.
 - **Clearances:** the lid is designed for a 0.3 mm gap (`gap`) on each side. If your printer runs tight or loose, change `gap` and re-export.
 - Tested in CAD only. Print the lid and check the snap force before printing a batch.
