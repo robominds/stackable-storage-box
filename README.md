@@ -16,6 +16,7 @@ Designed by **Mark Castelluccio**. The model was built in [SolidCraft](https://s
 | `stackable_box.3mf` | Ready to print: box and lid laid flat on their print faces |
 | `stackable_box.step` | Neutral CAD exchange format |
 | `print/stackable_box_box.stl`, `print/stackable_box_lid.stl` | One STL per part, already on its print face, for slicers without 3MF support |
+| `print/fittest_v6_lidfront.stl`, `print/fittest_v6_ring.stl` | Quick fit test: the front 38 mm of the lid (snap arms and bumps) and the top 6.6 mm of the box (grooves and catch notches). About 1 hour each in PLA |
 | `versions/` | Earlier design iterations (v1 to v5) |
 
 ## Features
@@ -31,7 +32,7 @@ Designed by **Mark Castelluccio**. The model was built in [SolidCraft](https://s
 - **Orientation:** the box stands on its base; the lid lies flat, top facing up. The `.3mf` and the STLs already have both parts placed this way.
 - **No supports needed.** Every downward-facing surface is chamfered to 45°: the groove ceilings, the label rail and the stacking chamfer. The only flat overhangs left are under 1 mm: the tops of the catch notches, and a 0.2 mm ledge where the label rail's chamfer meets the front wall.
 - **Clearances:** the lid is designed for a 0.4 mm gap (`gap`) on each side. If your printer runs tight or loose, change `gap` and re-export.
-- **Tested on a printer:** a full v5 lid and v6 fit-test sections (the front of the lid and a slice of the box rim) were printed in PLA on a MakerBot Replicator at 0.2 mm layers with a 0.4 mm nozzle. The v6 lid slides smoothly, the catch clicks shut, and the catch notches print cleanly. Other printers may need a different `gap`, so print the lid and check the fit before printing a batch.
+- **Tested on a printer:** a full v5 lid and v6 fit-test sections (the front of the lid and a slice of the box rim) were printed in PLA on a MakerBot Replicator at 0.2 mm layers with a 0.4 mm nozzle. The v6 lid slides smoothly, the catch clicks shut, and the catch notches print cleanly. Other printers may need a different `gap`. Print the two fit-test pieces first: slide the lid front into the ring and check that it moves freely and clicks shut.
 
 ## Size and parameters
 
